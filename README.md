@@ -1,6 +1,6 @@
 # CineHub
 
-CineHub is a movie discovery web app. Search for movies powered by the Open Movie Database (OMDb), open a movie's details in a dialogue (plot, genre, runtime, rating), then save titles to your watchlist stored in Supabase, and see the genres you like charted on the Favorites page.
+[CineHub](https://cinehub-zeta.vercel.app/) is a movie discovery web app. Search for movies powered by the Open Movie Database (OMDb), open a movie's details in a dialogue (plot, genre, runtime, rating), then save titles to your watchlist stored in Supabase, and see the genres you like charted on the Favorites page.
 
 **Targets:** Chrome, Firefox, Safari and Edge. The layout adapts to small screens but mobile is not a primary target.
 
