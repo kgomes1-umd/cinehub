@@ -1,0 +1,17 @@
+{
+  "name": "cinehub",
+  "version": "1.0.0",
+  "description": "CineHub - movie and TV discovery web app",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "nodemon -e '*'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
